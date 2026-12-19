@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "title": "Why Semantic HTML Matters",
+    "category": "HTML",
+    "date": "2026-11-02",
+    "excerpt": "Tags like header, main, section and footer describe the meaning of your content.",
+    "content": "Tags like header, main, section and footer describe the meaning of your content. Screen readers, search engines and other developers can understand the page structure much faster than a pile of div elements."
+  },
+  {
+    "id": 2,
+    "title": "Flexbox in Five Minutes",
+    "category": "CSS",
+    "date": "2026-11-09",
+    "excerpt": "Flexbox lays out items in one direction and makes alignment simple.",
+    "content": "Flexbox lays out items in one direction and makes alignment simple. Set display: flex on the parent, then use justify-content for the main axis and align-items for the cross axis. Add flex-wrap so items move to the next line on small screens."
+  },
+  {
+    "id": 3,
+    "title": "CSS Grid for Page Layouts",
+    "category": "CSS",
+    "date": "2026-11-16",
+    "excerpt": "Grid is built for two-dimensional layouts with rows and columns.",
+    "content": "Grid is built for two-dimensional layouts with rows and columns. With repeat(auto-fit, minmax(240px, 1fr)) you get a card layout that adapts to any screen width without media queries."
+  },
+  {
+    "id": 4,
+    "title": "Understanding Props in React",
+    "category": "React",
+    "date": "2026-11-23",
+    "excerpt": "Props let a parent component pass data down to its children.",
+    "content": "Props let a parent component pass data down to its children. A component that receives a title and a description can be reused many times with different values, which is the main idea behind reusable components."
+  },
+  {
+    "id": 5,
+    "title": "State and the useState Hook",
+    "category": "React",
+    "date": "2026-11-30",
+    "excerpt": "State is data that changes over time and makes the screen update.",
+    "content": "State is data that changes over time and makes the screen update. Calling the setter from useState tells React to render the component again with the new value, so a click can change what the user sees."
+  },
+  {
+    "id": 6,
+    "title": "JavaScript Array Methods You Will Use Daily",
+    "category": "JavaScript",
+    "date": "2026-12-04",
+    "excerpt": "map, filter and find turn lists of data into what the page needs.",
+    "content": "map, filter and find turn lists of data into what the page needs. In React, map renders a list of cards and filter powers search boxes and category buttons."
+  },
+  {
+    "id": 7,
+    "title": "What Is Computer Vision?",
+    "category": "AI",
+    "date": "2026-12-08",
+    "excerpt": "Computer vision teaches computers to understand images and video.",
+    "content": "Computer vision teaches computers to understand images and video. Libraries such as OpenCV and MediaPipe can detect faces and eyes in a camera feed, which is the starting point for projects like touchless interfaces."
+  },
+  {
+    "id": 8,
+    "title": "Making Your Site Responsive",
+    "category": "CSS",
+    "date": "2026-12-14",
+    "excerpt": "Design for the phone first, then add layout changes for larger screens.",
+    "content": "Design for the phone first, then add layout changes for larger screens. Use relative units, flexible grids, and add the viewport meta tag so the page scales properly on mobile devices."
+  }
+]
